@@ -36,7 +36,9 @@ def test_issued_receipt_is_attributed_to_member(alice: Identity) -> None:
 
 
 def test_principal_can_be_delegated(alice: Identity) -> None:
-    principal = "did:key:z6MkOwnerOfTheAction000000000000000000000000000"
+    # A real did:key: sm-arp validates the identifier as a whole, so a
+    # placeholder with characters outside base58 is rejected.
+    principal = Identity.generate("owner").did_key
     r = issue(
         alice,
         action=build_action(category="purchase", human_summary="bought on behalf"),

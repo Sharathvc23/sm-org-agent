@@ -6,6 +6,9 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+- **Delegated-principal test used a malformed `did:key`.** The fixture's placeholder contained characters outside base58, which sm-arp 0.6.2 and later reject now that identifiers are validated whole. The test now uses a generated `did:key`. The lockfile moves to sm-arp 0.8.0 so CI runs against the current release.
+
 ## [0.2.0] — 2026-11-11
 
 Audit 2026-11. Everything listed under "Unreleased" before this release had in
