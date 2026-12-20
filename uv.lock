@@ -547,16 +547,16 @@ wheels = [
 
 [[package]]
 name = "sm-arp"
-version = "0.2.1"
+version = "0.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "base58" },
     { name = "cryptography" },
     { name = "jcs" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/78/7b/ec320e196dd4a82c2a4a0cc83474cf2302e29eaebb1b33bbb7579e02acd1/sm_arp-0.2.1.tar.gz", hash = "sha256:1d3b0f59c5fed899697434e8f87985d65dbcb06ef2fec4fcffd0fb2765fb4044", size = 26741, upload-time = "2026-06-12T23:49:56.105Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c7/1d/3f92ccc848553ae497e3e2646ba6aecdb92b894f920e6daa3d07b7ae3bb2/sm_arp-0.8.0.tar.gz", hash = "sha256:0e86c571258d3e40a09b07d31a4534a35b0b69f2511269b06cd1112274c64f02", size = 118200, upload-time = "2026-12-09T20:16:55.086Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0b/c7/93a26f264e86dee7062c6b53fc67e3c909d01b62970aad8261e470c24cb5/sm_arp-0.2.1-py3-none-any.whl", hash = "sha256:7c16d475af5430351d9a6332075233b19390f85d228109896981643a71190233", size = 28412, upload-time = "2026-06-12T23:49:54.884Z" },
+    { url = "https://files.pythonhosted.org/packages/7d/73/61967fb5df35530f8e718bf8e8588610c5ec2d1b20f38b9c19cf3a02f35d/sm_arp-0.8.0-py3-none-any.whl", hash = "sha256:8f57027d6cb88e688a92675804ef58f5142f9649fcf61d9ee61d81de977f5be6", size = 89965, upload-time = "2026-12-09T20:16:53.882Z" },
 ]
 
 [[package]]
